@@ -1,0 +1,71 @@
+{
+  "javascript": [
+    { "title": "JavaScript Algorithms and Data Structures", "platform": "freeCodeCamp", "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/", "level": "Beginner" },
+    { "title": "The Complete JavaScript Course", "platform": "Udemy", "url": "https://www.udemy.com/course/the-complete-javascript-course/", "level": "Beginner to Advanced" },
+    { "title": "JavaScript: Understanding the Weird Parts", "platform": "Udemy", "url": "https://www.udemy.com/course/understand-javascript/", "level": "Intermediate" }
+  ],
+  "react": [
+    { "title": "React - The Complete Guide", "platform": "Udemy", "url": "https://www.udemy.com/course/react-the-complete-guide-incl-redux/", "level": "Beginner to Advanced" },
+    { "title": "Full Stack Open - React", "platform": "University of Helsinki", "url": "https://fullstackopen.com/en/", "level": "Intermediate" },
+    { "title": "React Foundations", "platform": "Next.js Docs", "url": "https://nextjs.org/learn/react-foundations", "level": "Beginner" }
+  ],
+  "nextjs": [
+    { "title": "Next.js App Router Course", "platform": "Next.js Docs", "url": "https://nextjs.org/learn", "level": "Beginner" },
+    { "title": "Next.js & React - The Complete Guide", "platform": "Udemy", "url": "https://www.udemy.com/course/nextjs-react-the-complete-guide/", "level": "Intermediate" }
+  ],
+  "python": [
+    { "title": "Python for Everybody", "platform": "Coursera", "url": "https://www.coursera.org/specializations/python", "level": "Beginner" },
+    { "title": "Automate the Boring Stuff with Python", "platform": "Free", "url": "https://automatetheboringstuff.com/", "level": "Beginner" },
+    { "title": "Python Bootcamp", "platform": "Udemy", "url": "https://www.udemy.com/course/complete-python-bootcamp/", "level": "Beginner to Advanced" }
+  ],
+  "machine learning": [
+    { "title": "Machine Learning Specialization", "platform": "Coursera", "url": "https://www.coursera.org/specializations/machine-learning-introduction", "level": "Beginner" },
+    { "title": "Fast.ai - Practical Deep Learning", "platform": "fast.ai", "url": "https://course.fast.ai/", "level": "Intermediate" },
+    { "title": "ML Crash Course", "platform": "Google", "url": "https://developers.google.com/machine-learning/crash-course", "level": "Beginner" }
+  ],
+  "deep learning": [
+    { "title": "Deep Learning Specialization", "platform": "Coursera", "url": "https://www.coursera.org/specializations/deep-learning", "level": "Intermediate" },
+    { "title": "Practical Deep Learning", "platform": "fast.ai", "url": "https://course.fast.ai/", "level": "Intermediate" }
+  ],
+  "node.js": [
+    { "title": "The Complete Node.js Developer Course", "platform": "Udemy", "url": "https://www.udemy.com/course/the-complete-nodejs-developer-course-2/", "level": "Beginner to Advanced" },
+    { "title": "Node.js Crash Course", "platform": "YouTube - Traversy Media", "url": "https://www.youtube.com/watch?v=fBNz5xF-Kx4", "level": "Beginner" }
+  ],
+  "typescript": [
+    { "title": "Understanding TypeScript", "platform": "Udemy", "url": "https://www.udemy.com/course/understanding-typescript/", "level": "Intermediate" },
+    { "title": "TypeScript Handbook", "platform": "Official Docs", "url": "https://www.typescriptlang.org/docs/handbook/intro.html", "level": "Beginner" }
+  ],
+  "sql": [
+    { "title": "SQL for Data Science", "platform": "Coursera", "url": "https://www.coursera.org/learn/sql-for-data-science", "level": "Beginner" },
+    { "title": "The Complete SQL Bootcamp", "platform": "Udemy", "url": "https://www.udemy.com/course/the-complete-sql-bootcamp/", "level": "Beginner" },
+    { "title": "SQLZoo", "platform": "Free", "url": "https://sqlzoo.net/", "level": "Beginner" }
+  ],
+  "mongodb": [
+    { "title": "MongoDB University - Free Courses", "platform": "MongoDB", "url": "https://learn.mongodb.com/", "level": "Beginner" },
+    { "title": "MongoDB - The Complete Guide", "platform": "Udemy", "url": "https://www.udemy.com/course/mongodb-the-complete-developers-guide/", "level": "Intermediate" }
+  ],
+  "docker": [
+    { "title": "Docker and Kubernetes: The Complete Guide", "platform": "Udemy", "url": "https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/", "level": "Intermediate" },
+    { "title": "Docker Crash Course", "platform": "YouTube - TechWorld with Nana", "url": "https://www.youtube.com/watch?v=3c-iBn73dDE", "level": "Beginner" }
+  ],
+  "aws": [
+    { "title": "AWS Certified Cloud Practitioner", "platform": "Coursera", "url": "https://www.coursera.org/learn/aws-cloud-practitioner-essentials", "level": "Beginner" },
+    { "title": "Ultimate AWS Certified Developer", "platform": "Udemy", "url": "https://www.udemy.com/course/aws-certified-developer-associate-dva-c01/", "level": "Intermediate" }
+  ],
+  "system design": [
+    { "title": "Grokking the System Design Interview", "platform": "Educative", "url": "https://www.educative.io/courses/grokking-modern-system-design-interview-for-engineers-managers", "level": "Intermediate" },
+    { "title": "System Design Primer", "platform": "GitHub", "url": "https://github.com/donnemartin/system-design-primer", "level": "Intermediate" }
+  ],
+  "git": [
+    { "title": "Git & GitHub Crash Course", "platform": "YouTube - Traversy Media", "url": "https://www.youtube.com/watch?v=SWYqp7iY_Tc", "level": "Beginner" },
+    { "title": "Pro Git Book", "platform": "Free", "url": "https://git-scm.com/book/en/v2", "level": "Beginner to Advanced" }
+  ],
+  "css": [
+    { "title": "CSS - The Complete Guide", "platform": "Udemy", "url": "https://www.udemy.com/course/css-the-complete-guide-incl-flexbox-grid-sass/", "level": "Beginner to Advanced" },
+    { "title": "Flexbox Froggy", "platform": "Free", "url": "https://flexboxfroggy.com/", "level": "Beginner" }
+  ],
+  "data structures": [
+    { "title": "Data Structures and Algorithms", "platform": "Coursera", "url": "https://www.coursera.org/specializations/data-structures-algorithms", "level": "Intermediate" },
+    { "title": "DSA Masterclass", "platform": "Udemy", "url": "https://www.udemy.com/course/js-algorithms-and-data-structures-masterclass/", "level": "Intermediate" }
+  ]
+}
